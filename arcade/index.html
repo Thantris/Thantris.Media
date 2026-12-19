@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a18">
+    <title>Thantris Arcade</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%239d72ff%22/><text x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-size=%2238%22 fill=%22white%22>★</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <button class="brand" id="homeButton" aria-label="Zur Spiele-Auswahl">
+          <span>THANTRIS</span>
+          <b>ARCADE</b>
+        </button>
+        <div class="score-pill">Highscore <strong id="highScore">0</strong></div>
+      </header>
+
+      <section id="menuView" class="menu-view">
+        <div class="hero">
+          <p>Thantris Media präsentiert</p>
+          <h1>Mini-Games für<br><span>jede Stimmung.</span></h1>
+        </div>
+        <div class="game-grid" id="gameGrid"></div>
+      </section>
+
+      <section id="gameView" class="game-view hidden" aria-live="polite">
+        <div class="game-header">
+          <button class="back-button" id="backButton" aria-label="Zurück zur Auswahl">← Zurück</button>
+          <h2 id="gameTitle"></h2>
+          <div class="live-score"><span>Punkte</span><strong id="liveScore">0</strong></div>
+        </div>
+        <div id="gameStage" class="game-stage"></div>
+        <div id="touchControls" class="touch-controls" aria-label="Steuerung"></div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
